@@ -1,13 +1,19 @@
-To Do:
+#To Do:
 
-#Landon:
-## Learn how to make maps in GMT with color-coded stations according to network
-## Read papers 
-## expand timeline to weekly status
-## Do BIDS application
-## Make “table of contents” for script
+##Landon:
+Learn how to make maps in GMT with color-coded stations according to network
+Read papers 
+expand timeline to weekly status
+Do BIDS application
+Make “table of contents” for script
 
-NCalTremors AGU Checkpoints
+##Bob
+
+
+##Brenda
+
+
+#NCalTremors AGU Checkpoints
 
 These are the things that we mentioned in the AGU abstract that we need to address on the poster.  We need to first, prioritize the goals, then decide on what steps we need to take by what dates to reach those goals.  
 
