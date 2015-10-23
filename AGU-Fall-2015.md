@@ -1,3 +1,12 @@
+To Do:
+
+#Landon:
+## Learn how to make maps in GMT with color-coded stations according to network
+## Read papers 
+## expand timeline to weekly status
+## Do BIDS application
+## Make “table of contents” for script
+
 NCalTremors AGU Checkpoints
 
 These are the things that we mentioned in the AGU abstract that we need to address on the poster.  We need to first, prioritize the goals, then decide on what steps we need to take by what dates to reach those goals.  
@@ -28,14 +37,9 @@ Ensure that we have enough disk space and computing power to handle the data
 
 
 
-
-
-
-
 Timeline:
 
 Week of:
-	
 	Aug 31: 
 	Sept 7:
 	Sept 14:
@@ -47,29 +51,15 @@ Week of:
 	Oct 26:
 	Nov 2:
 	Nov 9:
-	Nov 16:
-	Nov 23:
+
+	Nov 16: Research done
+	Nov 23:Poster done except small changes
 	Nov 30:
 	Dec 7:
 	Dec: 14: Present at AGU
 	
 
-	
 
-
-Research done by Nov 16
-Poster finished by Nov 23
-	
-
-
-To Do:
-
-Landon:
-Learn how to make maps in GMT with color-coded stations according to network
-Read papers 
-expand timeline to weekly status
-Do BIDS application
-Make “table of contents” for script
 
 
 Papers:
