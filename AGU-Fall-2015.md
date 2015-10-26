@@ -39,7 +39,7 @@ Ensure that we have enough disk space and computing power to handle the data
 	Oct 12:
 	Oct 19: 
 	Oct 26: 
-	Nov 2:  Finish Parkfield events. Decide what plots will go on poster    
+	Nov 2:  * Finish Parkfield events, Decide what plots will go on poster    
 	Nov 9:  Finish San Juan Batista events
 	Nov 16: Research done (make all plot that we want on the poster)
 	Nov 23: Poster done except small changes
