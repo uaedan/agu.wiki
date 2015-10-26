@@ -30,22 +30,29 @@ Ensure that we have enough disk space and computing power to handle the data
 
 #Timeline:
 
-	Aug 31: 
-	Sept 7:
-	Sept 14:
-	Sept 21:
-	Sept 28:
-	Oct 5:
-	Oct 12:
-	Oct 19: 
-	Oct 26: 
-	Nov 2:  * Finish Parkfield events, Decide what plots will go on poster    
-	Nov 9:  Finish San Juan Batista events
-	Nov 16: Research done (make all plot that we want on the poster)
-	Nov 23: Poster done except small changes
-	Nov 30:
-	Dec 7:
-	Dec: 14: Present at AGU
+*       Aug 31: 
+* 	Sept 7:
+* 	Sept 14:
+* 	Sept 21:
+* 	Sept 28:
+* 	Oct 5:
+* 	Oct 12:
+* 	Oct 19: 
+* 	Oct 26: 
+* 	Nov 2:  
+    * Finish Parkfield events
+    * Decide what plots will go on poster    
+* 	Nov 9:  
+    * Finish San Juan Batista events
+* 	Nov 16: 
+    * Research done 
+    * Make all plots that we want on the poster
+* 	Nov 23: 
+    * Poster done except small changes
+* 	Nov 30:
+* 	Dec 7:
+* 	Dec: 14: 
+    * Present at AGU
 
 #Papers:
 
