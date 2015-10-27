@@ -56,17 +56,17 @@ Ensure that we have enough disk space and computing power to handle the data
 
 #Papers:
 
-    *Tremor Discovered -- Obara, Science, 2002.
-    *Relation of Tremor to slip (ETS) -- Rogers and Dragert, Science, 2003
-    Tremors on Strike-Slip boundary (California) -- Nadeau and Dolenc, Science, 2005.
-    Triggered Tremor, Gomberg et al, Science, 2008.
-    *Tremor and the 2004 Parkfield M6 -- Brenguier et al., Science, 2008.
-				        -- Nadeau and Guilhem, Science, 2009.
-				        -- Shelly, GRL, 2009.
-    *LFEs in Tremor -- Shelly and Hardebeck, GRL, 2010.
-        * Brenda presenting this one on Tues, Nov 3
-    Tremor Migration -- Shelly, Nature, 2010.
-    *Tremor correlation to Tides -- Thomas et al., Nature, 2010.
-    Tremor as indicators of deep slow-slip events (SSE) -- Guilhem and Nadeau, EPSL, 2012.
+* Tremor Discovered -- Obara, Science, 2002.
+* Relation of Tremor to slip (ETS) -- Rogers and Dragert, Science, 2003
+* Tremors on Strike-Slip boundary (California) -- Nadeau and Dolenc, Science, 2005.
+* Triggered Tremor, Gomberg et al, Science, 2008.
+* Tremor and the 2004 Parkfield M6 -- Brenguier et al., Science, 2008.
+    * Nadeau and Guilhem, Science, 2009.
+    * Shelly, GRL, 2009.
+* LFEs in Tremor -- Shelly and Hardebeck, GRL, 2010.
+    * Brenda presenting this one on Tues, Nov 3
+* Tremor Migration -- Shelly, Nature, 2010.
+* Tremor correlation to Tides -- Thomas et al., Nature, 2010.
+* Tremor as indicators of deep slow-slip events (SSE) -- Guilhem and Nadeau, EPSL, 2012.
 
     
