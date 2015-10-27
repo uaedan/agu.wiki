@@ -64,6 +64,7 @@ Ensure that we have enough disk space and computing power to handle the data
 				        -- Nadeau and Guilhem, Science, 2009.
 				        -- Shelly, GRL, 2009.
     *LFEs in Tremor -- Shelly and Hardebeck, GRL, 2010.
+        * Brenda presenting this one on Tues, Nov 3
     Tremor Migration -- Shelly, Nature, 2010.
     *Tremor correlation to Tides -- Thomas et al., Nature, 2010.
     Tremor as indicators of deep slow-slip events (SSE) -- Guilhem and Nadeau, EPSL, 2012.
